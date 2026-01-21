@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package se.kth.compilers;
 
 import org.junit.jupiter.api.AfterEach;

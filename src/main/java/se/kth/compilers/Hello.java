@@ -1,3 +1,4 @@
+// Migrated to Java 21 by Java Migration Accelerator
 package se.kth.compilers;
 
 public class Hello {
